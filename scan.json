@@ -1,63 +1,59 @@
 {
-  "asOf": "2026-11-24",
+  "asOf": "2026-12-01",
   "brief": [
     {
-      "title": "A new US Congress changes the odds.",
-      "text": "Democrats won both houses in the November 3 midterms. Expect more AI oversight hearings and pushes on privacy and kids' safety, and less chance of Congress overriding state AI laws. Any bill still faces a veto and the Senate filibuster. The lame-duck KIDS Act faces fading Senate prospects.",
+      "title": "Canada confirms AI-enabled federal cyberattack; data compromised.",
+      "text": "PM Carney confirmed on December 1 that some federal data was compromised following weeks of AI-enabled intrusions. The export-permit system (NEXCOL) was breached November 25 and restored November 28. National Defence's recruitment site was also affected. The government will notify affected individuals. The incident raises pressure to pass C-22 (lawful access) before the December recess.",
       "sources": [
         [
-          "IAPP",
-          "https://iapp.org/news/a/democratic-midterm-wins-set-stage-for-tougher-tech-and-ai-scrutiny"
+          "CTV News (Dec. 1, 2026)",
+          "https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/"
         ],
+        [
+          "Global News (Dec. 1, 2026)",
+          "https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/"
+        ]
+      ]
+    },
+    {
+      "title": "UK cyber bill in ping-pong; Canada's C-22 returns with 11 amendments.",
+      "text": "The UK Cyber Security and Resilience Bill is now in ping-pong: the Commons rejected both Lords amendments on November 24 and returned it to the Lords. No date is set; the bill must pass by April 29, 2027. In Canada, the Senate national security committee approved 11 amendments to the lawful access bill C-22 on November 25 and tabled its report November 26. Senate third reading could come before the December recess.",
+      "sources": [
+        [
+          "CSRB ping-pong",
+          "https://cybersecurityandresiliencebill.com/blog/cyber-security-resilience-bill-clears-lords-ping-pong"
+        ],
+        [
+          "LEGISinfo: C-22",
+          "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
+        ],
+        [
+          "CBC News: C-22 Senate",
+          "https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-senate-9.7430455"
+        ]
+      ]
+    },
+    {
+      "title": "US CIRCIA final rule faces December 11 sunset; still at White House.",
+      "text": "A statutory deadline was moved to December 11, 2026, putting pressure on the White House to publish CISA's CIRCIA cyber-incident reporting final rule. OMB review is still pending as of December 1. Even if published in December, mandatory 72-hour reporting for critical infrastructure would not start before late February 2027 after the 60-day effectiveness period.",
+      "sources": [
+        [
+          "CIRCIA sunset: Nat'l Law Review",
+          "https://natlawreview.com/article/circia-final-rule-nears-completion-prepare-now-for-new-cyber-incident-reporting"
+        ],
+        [
+          "HIPAA Journal: CIRCIA OMB",
+          "https://www.hipaajournal.com/cisa-circia-final-rule-white-house-review/"
+        ]
+      ]
+    },
+    {
+      "title": "US lame-duck KIDS Act prospects fade as Congress winds down.",
+      "text": "The 119th Congress ends January 3, 2027. Senate and House versions of kids' online safety legislation still differ on the duty of care, and no floor vote is scheduled. If the bills are not passed this session, they die and must be reintroduced in the new Congress.",
+      "sources": [
         [
           "Bloomberg Law: KIDS Act lame duck",
           "https://news.bloomberglaw.com/bloomberg-government-news/kids-online-safety-bills-prospects-fade-in-lame-duck-session"
-        ]
-      ]
-    },
-    {
-      "title": "UK cyber bill is one Commons vote from Royal Assent.",
-      "text": "The Commons was scheduled to consider 112 Lords amendments on November 24 — the last step before Royal Assent. The government moved to disagree with both Lords defeats. No date for Royal Assent yet, but the bill must pass by April 29, 2027 or lapse.",
-      "sources": [
-        [
-          "UK Parliament: CSR Bill stages",
-          "https://bills.parliament.uk/bills/4035/stages"
-        ],
-        [
-          "CSRB status",
-          "https://cybersecurityandresiliencebill.com/"
-        ]
-      ]
-    },
-    {
-      "title": "Canada moves its online safety bill and funds a regulator.",
-      "text": "Bill C-34 is in committee with hearings underway (Nov 17, 19, 24). Bill C-36 second reading has begun in the House. Budget 2026 funds the commission that would enforce both. Canada also signed a voluntary AI-incident early-warning declaration on November 9.",
-      "sources": [
-        [
-          "LEGISinfo: C-34",
-          "https://www.parl.ca/legisinfo/en/bill/45-1/c-34"
-        ],
-        [
-          "LEGISinfo: C-36",
-          "https://www.parl.ca/legisinfo/en/bill/45-1/c-36"
-        ],
-        [
-          "Budget 2026, Chapter 5",
-          "https://budget.canada.ca/2026/report-rapport/chap5-en.html"
-        ]
-      ]
-    },
-    {
-      "title": "Colorado finalizes AI rules; White House SI deadline looms.",
-      "text": "Colorado's AG adopted 76 pages of AI rules on November 19; both statutes take effect January 1, 2027. The White House legislative-language deadline on defining \"super intelligence\" falls around November 28, and the Super Intelligence Force 120-day report is due in early February 2027.",
-      "sources": [
-        [
-          "Consumer Financial Services Law Monitor",
-          "https://www.consumerfinancialserviceslawmonitor.com/2026/11/colorado-finalizes-automated-decision-making-technology-rules-servicing-and-collections-are-in-and-human-review-gets-a-commercial-reasonableness-roadmap/"
-        ],
-        [
-          "E.O. 14434 (Federal Register)",
-          "https://www.federalregister.gov/documents/2026/10/02/2026-20321/inaugurating-the-era-of-super-intelligence"
         ]
       ]
     }
@@ -75,11 +71,15 @@
       "CA": [
         [
           "pending",
-          "PIPEDA in force; C-36 at second reading (debate began Nov 2026); Children's Privacy Code issued Oct 2026; surveillance pricing guidance coming",
+          "PIPEDA in force; C-36 at second reading (debate Nov 30); C-22 (lawful access) at Senate report stage with 11 amendments; Children's Privacy Code out Oct 2026",
           [
             [
               "Bill C-36 (openparliament.ca)",
               "https://openparliament.ca/bills/45-1/C-36/"
+            ],
+            [
+              "LEGISinfo: C-22",
+              "https://www.parl.ca/legisinfo/en/bill/45-1/c-22"
             ],
             [
               "OPC Children's Privacy Code",
@@ -131,11 +131,15 @@
         ],
         [
           "law",
-          "Critical Cyber Systems Protection Act passed June 2026; regulations pending",
+          "Critical Cyber Systems Protection Act in force; first AI-enabled federal network breach confirmed Dec. 1, 2026 (regulations pending)",
           [
             [
               "Bill C-8 (openparliament.ca)",
               "https://openparliament.ca/bills/45-1/C-8/"
+            ],
+            [
+              "CTV News: federal cyberattack (Dec. 1, 2026)",
+              "https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/"
             ]
           ]
         ],
@@ -318,19 +322,14 @@
   },
   "watch": [
     {
-      "when": "Now / pending",
-      "what": "UK Cyber Security and Resilience Bill: Commons voted on Lords amendments Nov 24",
-      "why": "If accepted, Royal Assent follows shortly. If the Commons disagrees with Lords amendments, ping-pong between chambers continues. The bill must pass by April 29, 2027."
-    },
-    {
-      "when": "~Nov 28, 2026",
-      "what": "White House legislative language defining 'super intelligence'",
-      "why": "The 60-day deadline from the September 29 executive order falls around November 28. The definition will determine what technologies federal AI laws cover."
+      "when": "Pending — Lords to respond",
+      "what": "UK Cyber Security and Resilience Bill: Lords must accept or challenge Commons reasons",
+      "why": "Commons rejected two Lords amendments on November 24. Lords must now respond before Royal Assent. No date set; bill lapses if not passed by April 29, 2027."
     },
     {
       "when": "~Early Feb 2027",
       "what": "Super Intelligence Force 120-day report on AI risks and opportunities",
-      "why": "First sign of whether US federal AI oversight goes beyond voluntary commitments."
+      "why": "First sign of whether US federal AI oversight goes beyond voluntary commitments. The White House legislative language defining 'super intelligence' was due November 28; that internal proposal has not been made public."
     },
     {
       "when": "By Jan 1, 2027",
@@ -345,7 +344,7 @@
     {
       "when": "Jan 3, 2027",
       "what": "119th US Congress ends; lame-duck KIDS Act / KOSA window closes",
-      "why": "Senate prospects for the KIDS Act are fading. Unpassed bills die when the new Congress starts January 3."
+      "why": "Senate and House versions differ on duty of care. No floor vote scheduled. Unpassed bills die when the new Congress starts January 3."
     },
     {
       "when": "Jan 20, 2027",
@@ -353,14 +352,24 @@
       "why": "The OPC may revise the Code after comments."
     },
     {
-      "when": "By end of 2026",
+      "when": "By Dec 11, 2026 (statutory deadline)",
       "what": "US CIRCIA final rule",
-      "why": "Sets 72-hour incident and 24-hour ransom-payment reporting for critical infrastructure; still at White House OMB review as of mid-November."
+      "why": "A sunset provision moves the deadline to December 11, 2026. OMB review still pending as of December 1. Even if published in December, mandatory reporting would not start before late February 2027."
+    },
+    {
+      "when": "Before December recess (~Dec. 19)",
+      "what": "Canada Bill C-22: Senate third reading vote",
+      "why": "Senate committee tabled report with 11 amendments on November 26. Senate third reading could come before the December recess; then the bill returns to the House for the government's response."
     },
     {
       "when": "Fall–Winter 2026",
       "what": "Canada Bill C-34 committee hearings; C-36 second reading",
-      "why": "C-34 (CHPC) hearings underway (Nov 17, 19, 24+); C-36 second reading debate begun. Committee hearings shape Canada's online safety and privacy rules."
+      "why": "C-34 (CHPC) meetings 53–56 held Nov. 17–26; more scheduled. C-36 second reading debate sat November 30 but no vote is set."
+    },
+    {
+      "when": "Ongoing — Dec. 1 investigation",
+      "what": "Canada federal AI-enabled cyberattack: scope and notification",
+      "why": "Investigation ongoing. Scope of compromised data not yet confirmed; breach notification to affected parties expected once confirmed."
     },
     {
       "when": "No date set",
@@ -374,6 +383,44 @@
     }
   ],
   "items": [
+    {
+      "id": "ca-fedcyber2026",
+      "date": "2026-11-25",
+      "type": "enforcement",
+      "jur": "CA",
+      "topics": [
+        "cyber",
+        "privacy"
+      ],
+      "priority": "act",
+      "title": "Canada confirms AI-enabled cyberattack on federal networks; data compromised",
+      "what": "Prime Minister Carney confirmed on December 1 that some federal data was compromised following weeks of AI-enabled intrusions on government networks. Global Affairs Canada discovered on November 25 that its military export-permit system (NEXCOL) had been breached; it was taken offline and restored November 28. National Defence's recruitment site was also among those affected. The government said it would notify affected individuals and organizations.",
+      "why": "If you submitted information to federal portals in recent weeks — including export permit applications — watch for a government notification. For all organizations: AI-enabled tools are compressing the window between vulnerability disclosure and exploitation. Carney warned that AI-driven national security threats \"are only going to increase.\"",
+      "expert": [
+        "NEXCOL handles export permits for military and strategic goods, arms import permits and related certificates — data includes applicant personal and organizational information.",
+        "The Office of the Chief Information Officer announced on December 1 that networks had been targeted over several weeks by hackers using AI-enabled tools.",
+        "The Canadian Centre for Cyber Security noted that AI-enabled tools allow attackers to link and repeat attack stages across many targets, compressing patch windows.",
+        "Government has not publicly identified the perpetrators or their national origin; scope of compromised data not confirmed as of December 1.",
+        "Privacy Act, R.S.C. 1985, c. P-21, s. 6.3: federal institutions must report material breaches to the OPC and notify affected individuals when there is a risk of significant harm.",
+        "The incident may accelerate pressure to pass C-22 (lawful access) before the December recess. It underscores the case for C-8's critical infrastructure protections."
+      ],
+      "cite": "CTV News, Dec. 1, 2026; Government of Canada statement, Dec. 1, 2026.",
+      "sources": [
+        [
+          "CTV News (Dec. 1, 2026)",
+          "https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/"
+        ],
+        [
+          "The Factum (Nov. 25, 2026)",
+          "https://thefactum.ai/articles/2f81363b-b612-478d-9389-040746ea4664"
+        ],
+        [
+          "Global News (Dec. 1, 2026)",
+          "https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/"
+        ]
+      ],
+      "checked": "2026-12-01"
+    },
     {
       "id": "us-midterms",
       "date": "2026-11-03",
@@ -460,15 +507,15 @@
         "cyber"
       ],
       "priority": "prepare",
-      "title": "UK Cyber Security and Resilience Bill: Commons considers Lords amendments today",
-      "what": "The Commons was scheduled to consider 112 Lords amendments on November 24 — the last parliamentary step before Royal Assent. The government moved to disagree with both Lords defeats (a regime-wide review amendment and a foreign powers register). If the Commons agrees on the text, Royal Assent follows shortly. If it disagrees with Lords amendments, the bill enters ping-pong. No date for Royal Assent is confirmed; the bill must pass by April 29, 2027 or lapse.",
+      "title": "UK Cyber Security and Resilience Bill: in ping-pong after Commons rejects Lords amendments",
+      "what": "On November 24 the Commons rejected both Lords amendments the government opposed: a foreign-powers register (by 260 to 98) and a regime-wide effectiveness review (without a division). The bill is now in ping-pong, returned to the Lords with Commons reasons. No date has been set for the Lords to consider the Commons reasons; the bill must receive Royal Assent before April 29, 2027 or it lapses.",
       "why": "If the bill becomes law, managed IT service providers and key suppliers to UK essential services face new reporting duties and possible direct regulation. Watch for commencement regulations to set when obligations start.",
       "expert": [
-        "Commons debate capped at three hours on November 24. Government moved to disagree with two Lords amendments (regime-wide review; foreign powers register).",
-        "112 total Lords amendments: 5 from Grand Committee, 103 from Report Stage, 4 from Third Reading.",
+        "Commons voted on Nov. 24, 2026: disagreed with Lords amendment for a foreign-powers register (260 to 98) and with the NIS-regime review amendment (without a division).",
+        "Bill returned to Lords for consideration of Commons reasons; Lords may accept, insist, or offer a compromise amendment.",
         "Amends the Network and Information Systems Regulations 2018. Extends scope to managed service providers and designated critical suppliers; tightens incident reporting (initial notice within 24 hours, full report within 72 hours).",
-        "Carry-over extension granted November 4, 2026, extending parliamentary deadline to April 29, 2027.",
-        "Outcome of November 24 vote not yet confirmed as of publication of this update."
+        "One Lords amendment enabling coverage of incidents involving AI agents losing control is not publicly reported as contested.",
+        "Carry-over extension to April 29, 2027 was granted November 4, 2026."
       ],
       "cite": "Cyber Security and Resilience (Network and Information Systems) Bill (DSIT).",
       "sources": [
@@ -485,7 +532,7 @@
           "https://cybersecurityandresiliencebill.com/timeline"
         ]
       ],
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "id": "uk-cma-microsoft",
@@ -899,7 +946,7 @@
       ],
       "priority": "prepare",
       "title": "UK Cyber Security and Resilience Bill cleared the Lords; at Commons November 24",
-      "what": "This bill updates the UK's cyber rules for essential services. It brings managed IT service providers and key suppliers into scope and requires faster reporting of cyber incidents. The Lords passed it at third reading on November 2 with amendments. The Commons considers those amendments on November 24, the last step before Royal Assent.",
+      "what": "This bill updates UK cyber rules for essential services. It brings managed IT service providers and key suppliers into scope and requires faster reporting. After Lords third reading on November 2, the Commons considered Lords amendments on November 24 but rejected two of them. The bill is now in ping-pong between the chambers. Royal Assent must come by April 29, 2027.",
       "why": "If you provide IT services to UK essential services, such as health, energy, water or transport, you may soon be directly regulated. Expect new reporting duties and contract terms from customers.",
       "track": {
         "stages": [
@@ -916,9 +963,9 @@
       "expert": [
         "Amends the Network and Information Systems Regulations 2018.",
         "Extends scope to managed service providers and \"designated critical suppliers\"; tighter incident reporting (initial notice within 24 hours, full report within 72 hours).",
-        "Carried over into the 2026–27 session (King's Speech, May 13, 2026). Lords third reading November 2, 2026; Commons carry-over motion November 4; Commons consideration of Lords amendments November 24.",
-        "Government moved to disagree with two Lords amendments: a regime-wide statutory review and a register of foreign powers. If the Lords insist, the bill enters ping-pong.",
-        "Outcome of November 24 Commons vote not yet confirmed at publication of this update."
+        "Commons November 24: rejected foreign-powers register (260–98) and NIS-review amendment. Bill returned to Lords.",
+        "Lords must now respond to Commons reasons — accept, insist, or offer a compromise — before Royal Assent.",
+        "No date set for Lords consideration; must pass by April 29, 2027."
       ],
       "cite": "Cyber Security and Resilience (Network and Information Systems) Bill (DSIT).",
       "sources": [
@@ -935,7 +982,7 @@
           "https://cybersecurityandresiliencebill.com/blog/cyber-security-resilience-bill-clears-lords-ping-pong"
         ]
       ],
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "id": "uk-copyright",
@@ -1297,13 +1344,14 @@
       ],
       "priority": "prepare",
       "title": "US critical infrastructure cyber reporting rule is at final White House review",
-      "what": "CISA has sent its final rule requiring critical infrastructure organizations to report significant cyber incidents within 72 hours and ransom payments within 24 hours to the White House for review, the last step before publication. As of mid-November 2026 it remains listed as pending at the White House OMB.",
+      "what": "CISA sent its CIRCIA final rule to the White House (OMB/OIRA) on October 1, 2026 for review. As of December 1 it remains pending. A statutory sunset deadline was moved to December 11, 2026. OMB has up to 90 days to review; even if the rule publishes in December, a 60-day effectiveness period would push the mandatory reporting start to late February 2027 at the earliest.",
       "why": "If you operate in a US critical infrastructure sector, map out who would report and how, now. Publication is expected before the end of 2026, and the 72-hour window will be hard to meet without a plan.",
       "expert": [
-        "Cyber Incident Reporting for Critical Infrastructure Act of 2022 (CIRCIA); NPRM April 2024 with sector- and size-based coverage criteria.",
-        "OIRA recorded receipt of the final rule (RIN 1670-AA04) on October 1, 2026, and still listed it as pending as of mid-November 2026. The final text, covered-entity test and effective date are not public until it is published.",
-        "CISA updated its cyber incident reporting form in November 2026 as preparation for the broader mandate, but the main rule is not yet published.",
-        "Treat the 72-hour and 24-hour clocks as planning assumptions until the final text is out."
+        "Cyber Incident Reporting for Critical Infrastructure Act of 2022 (CIRCIA); NPRM April 2024.",
+        "OIRA received the final rule (RIN 1670-AA04) October 1, 2026; still pending as of December 1.",
+        "A statutory sunset provision (Div. B, s. 2011 of P.L. 119-103) moved the deadline to December 11, 2026, creating pressure to publish before that date.",
+        "Even if published in December, the rule needs a 60-day effectiveness period, so mandatory reporting would not start before late February 2027.",
+        "Treat the 72-hour (cyber incident) and 24-hour (ransom payment) reporting windows as planning assumptions until the final text is published."
       ],
       "cite": "6 U.S.C. § 681 et seq. (CIRCIA).",
       "sources": [
@@ -1320,7 +1368,7 @@
           "https://www.hipaajournal.com/cisa-circia-final-rule-white-house-review/"
         ]
       ],
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "id": "cusma",
@@ -1401,7 +1449,7 @@
       ],
       "priority": "prepare",
       "title": "Canada's Bill C-36 would replace PIPEDA with a tougher privacy law",
-      "what": "The Protecting Privacy and Consumer Data Act would replace the privacy part of PIPEDA. It was introduced in June; second-reading debate began in the House in early November 2026 but no vote has been scheduled.",
+      "what": "Canada's Bill C-36 would replace PIPEDA with the Protecting Privacy and Consumer Data Act. Second reading debate continued in the House on November 30, 2026. No vote is set. The new law cannot come into force until Bill C-34 is also enacted.",
       "why": "If it passes, penalties could reach $10 million or 3% of worldwide revenue, and people could sue after a regulator finding. Start mapping personal data, especially data sent outside Canada. Bill C-36 cannot come into force until Bill C-34 is also enacted.",
       "track": {
         "stages": [
@@ -1433,7 +1481,7 @@
           "https://tonhs.github.io/Privacy-and-AI-Reg-Scan/"
         ]
       ],
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "id": "ca-c34",
@@ -1446,7 +1494,7 @@
       ],
       "priority": "watch",
       "title": "Canada's Bill C-34 is at committee: hearings underway November 17, 19, 24+",
-      "what": "The Safe Social Media Act would impose safety duties on social media and AI chatbot services, including an under-16 account restriction, AI content labelling and digital safety plans. A new Digital Safety Commission would enforce it. It passed second reading on October 29. The Canadian Heritage committee held its first hearings on November 17 and 19 and has scheduled at least 16 hours of witness testimony.",
+      "what": "Canada's Bill C-34 is at Heritage committee. The Safe Social Media Act would impose safety duties on social media platforms and AI chatbot services and restrict under-16 accounts. Committee held hearings on November 17 (meeting 53), 19 (meeting 54), 24 (meeting 55), and 26 (meeting 56).",
       "why": "Compared with the UK, Canada's under-16 rule is less absolute, since the regulator can exempt services with enough safeguards. Platforms serving both countries should plan for both.",
       "track": {
         "stages": [
@@ -1484,7 +1532,7 @@
           "https://www.nationalobserver.com/2026/11/23/news/youth-social-media-ban-committee"
         ]
       ],
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "id": "ca-c22",
@@ -1496,8 +1544,8 @@
         "privacy"
       ],
       "priority": "watch",
-      "title": "Canada's lawful access bill C-22 — civil society urges Senate amendments before recess",
-      "what": "The bill would make it easier for police and intelligence to get subscriber information from online service providers and would require providers to be able to help with authorized access. It has passed the House and is being studied by the Senate national security committee. On November 24 a letter from 26 rights, refugee and privacy organizations urged the Prime Minister to back targeted amendments before the committee finishes.",
+      "title": "Canada's lawful access bill C-22 — Senate committee sends back 11 amendments",
+      "what": "The Senate national security committee heard 54 witnesses over 11 hours, then approved 11 amendments on November 25 and tabled its report on November 26. The bill is now at Senate report stage. If the Senate passes it with amendments, it returns to the House for the government to respond. Senate third reading could come before the December recess.",
       "why": "Internet, messaging and hosting providers could face new obligations, including keeping metadata. Senate amendments are still possible and expected before the December recess.",
       "track": {
         "stages": [
@@ -1512,10 +1560,10 @@
       },
       "expert": [
         "Part 1: Criminal Code changes including expedited subscriber-information confirmation. Part 2: Supporting Authorized Access to Information Act (provider capability obligations).",
-        "House amendments: metadata retention reduced from one year to six months; narrow compelled-decryption clause added.",
-        "OPC asked for a closed list of subscriber identifiers, a necessity and proportionality test, and clear protection against systemic vulnerabilities in encryption.",
-        "Nov. 2, 2026: Privacy Commissioner told SECD subscriber-information demands remain broad for a reasonable-suspicion threshold and \"publicly available\" is undefined.",
-        "Nov. 24, 2026: 26 civil-society organizations wrote to PM Carney urging Senate amendments. Senate votes expected before the December recess."
+        "Senate committee (SECD) heard 54 witnesses over 11 hours (Nov. 2–23) and voted on 19 proposed amendments, approving 11. Report tabled November 26, 2026.",
+        "If the Senate passes the bill at third reading with amendments, it returns to the House for a government response.",
+        "OPC asked for a closed list of subscriber identifiers, a necessity and proportionality test, and clear protection against encryption.",
+        "Nov. 24: 26 civil-society organizations wrote to PM Carney urging Senate amendments; committee approved 11 on Nov. 25."
       ],
       "cite": "Bill C-22, Lawful Access Act, 2026.",
       "sources": [
@@ -1540,7 +1588,7 @@
           "https://openparliament.ca/bills/45-1/C-22/"
         ]
       ],
-      "checked": "2026-11-24"
+      "checked": "2026-12-01"
     },
     {
       "id": "ca-c8",

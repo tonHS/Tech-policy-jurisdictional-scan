@@ -61,28 +61,28 @@ Law firm bulletins, IAPP, Tech Policy Press, Michael Geist's blog, Congressional
 ## 2. Cited in the current edition
 
 <!-- cited:start -->
-_Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
+_Generated from `scan.json` (current to 2026-12-01). Do not edit by hand._
 
 ### Monthly brief
 
-- **A new US Congress changes the odds.**
-  - [IAPP](https://iapp.org/news/a/democratic-midterm-wins-set-stage-for-tougher-tech-and-ai-scrutiny)
+- **Canada confirms AI-enabled federal cyberattack; data compromised.**
+  - [CTV News (Dec. 1, 2026)](https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/)
+  - [Global News (Dec. 1, 2026)](https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/)
+- **UK cyber bill in ping-pong; Canada's C-22 returns with 11 amendments.**
+  - [CSRB ping-pong](https://cybersecurityandresiliencebill.com/blog/cyber-security-resilience-bill-clears-lords-ping-pong)
+  - [LEGISinfo: C-22](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
+  - [CBC News: C-22 Senate](https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-senate-9.7430455)
+- **US CIRCIA final rule faces December 11 sunset; still at White House.**
+  - [CIRCIA sunset: Nat'l Law Review](https://natlawreview.com/article/circia-final-rule-nears-completion-prepare-now-for-new-cyber-incident-reporting)
+  - [HIPAA Journal: CIRCIA OMB](https://www.hipaajournal.com/cisa-circia-final-rule-white-house-review/)
+- **US lame-duck KIDS Act prospects fade as Congress winds down.**
   - [Bloomberg Law: KIDS Act lame duck](https://news.bloomberglaw.com/bloomberg-government-news/kids-online-safety-bills-prospects-fade-in-lame-duck-session)
-- **UK cyber bill is one Commons vote from Royal Assent.**
-  - [UK Parliament: CSR Bill stages](https://bills.parliament.uk/bills/4035/stages)
-  - [CSRB status](https://cybersecurityandresiliencebill.com/)
-- **Canada moves its online safety bill and funds a regulator.**
-  - [LEGISinfo: C-34](https://www.parl.ca/legisinfo/en/bill/45-1/c-34)
-  - [LEGISinfo: C-36](https://www.parl.ca/legisinfo/en/bill/45-1/c-36)
-  - [Budget 2026, Chapter 5](https://budget.canada.ca/2026/report-rapport/chap5-en.html)
-- **Colorado finalizes AI rules; White House SI deadline looms.**
-  - [Consumer Financial Services Law Monitor](https://www.consumerfinancialserviceslawmonitor.com/2026/11/colorado-finalizes-automated-decision-making-technology-rules-servicing-and-collections-are-in-and-human-review-gets-a-commercial-reasonableness-roadmap/)
-  - [E.O. 14434 (Federal Register)](https://www.federalregister.gov/documents/2026/10/02/2026-20321/inaugurating-the-era-of-super-intelligence)
 
 ### Where each country stands (comparison grid)
 
-- **CA · Privacy & data**: PIPEDA in force; C-36 at second reading (debate began Nov 2026); Children's Privacy Code issued Oct 2026; surveillance pricing guidance coming
+- **CA · Privacy & data**: PIPEDA in force; C-36 at second reading (debate Nov 30); C-22 (lawful access) at Senate report stage with 11 amendments; Children's Privacy Code out Oct 2026
   - [Bill C-36 (openparliament.ca)](https://openparliament.ca/bills/45-1/C-36/)
+  - [LEGISinfo: C-22](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
   - [OPC Children's Privacy Code](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/)
 - **CA · AI**: No AI law; national strategy, transparency consultation closed Sept 23 (results pending), agentic AI resolution at GPA Nov 2026
   - [ISED consultation](https://www.canada.ca/en/innovation-science-economic-development/news/2026/07/government-of-canada-launches-public-consultation-on-ai-transparency.html)
@@ -93,8 +93,9 @@ _Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
 - **CA · Competition & digital markets**: Competition Act; Bureau studying algorithmic pricing; OPC also consulting on surveillance pricing
   - [Competition Bureau report](https://www.canada.ca/en/competition-bureau/news/2026/01/competition-bureau-report-highlights-public-feedback-on-algorithmic-pricing-and-competition.html)
   - [OPC: surveillance pricing (Nov. 23, 2026)](https://www.ctvnews.ca/canada/article/privacy-commissioner-says-transparency-on-surveillance-pricing-needed/)
-- **CA · Cybersecurity**: Critical Cyber Systems Protection Act passed June 2026; regulations pending
+- **CA · Cybersecurity**: Critical Cyber Systems Protection Act in force; first AI-enabled federal network breach confirmed Dec. 1, 2026 (regulations pending)
   - [Bill C-8 (openparliament.ca)](https://openparliament.ca/bills/45-1/C-8/)
+  - [CTV News: federal cyberattack (Dec. 1, 2026)](https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/)
 - **CA · Digital trade & tax**: CUSMA on annual review; streaming payments being scrapped
   - [CUSMA review (Blakes)](https://www.blakes.com/insights/u-s-declines-to-renew-cusma-at-first-joint-review-what-businesses-need-to-know/)
   - [Streaming reset (CP24)](https://www.cp24.com/news/canada/2026/07/29/ottawa-to-eliminate-streamers-cancon-payments-provide-government-funding-instead/)
@@ -134,7 +135,12 @@ _Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
 
 ### Items
 
-- **UK Cyber Security and Resilience Bill: Commons considers Lords amendments today** · UK · 2026-11-24 · last checked 2026-11-24
+- **Canada confirms AI-enabled cyberattack on federal networks; data compromised** · CA · 2026-11-25 · last checked 2026-12-01
+  - Citation: CTV News, Dec. 1, 2026; Government of Canada statement, Dec. 1, 2026.
+  - [CTV News (Dec. 1, 2026)](https://www.ctvnews.ca/politics/article/carney-says-data-was-compromised-in-unauthorized-cyber-activity-on-government-networks/)
+  - [The Factum (Nov. 25, 2026)](https://thefactum.ai/articles/2f81363b-b612-478d-9389-040746ea4664)
+  - [Global News (Dec. 1, 2026)](https://globalnews.ca/news/12173409/ai-cyber-attacks-canada/)
+- **UK Cyber Security and Resilience Bill: in ping-pong after Commons rejects Lords amendments** · UK · 2026-11-24 · last checked 2026-12-01
   - Citation: Cyber Security and Resilience (Network and Information Systems) Bill (DSIT).
   - [UK Parliament: bill stages](https://bills.parliament.uk/bills/4035/stages)
   - [CSRB: Lords ping-pong](https://cybersecurityandresiliencebill.com/blog/cyber-security-resilience-bill-clears-lords-ping-pong)
@@ -154,7 +160,7 @@ _Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
   - [IAPP](https://iapp.org/news/a/democratic-midterm-wins-set-stage-for-tougher-tech-and-ai-scrutiny)
   - [TIME](https://time.com/article/2026/11/04/midterm-elections-results-ai-industry-data-centers/)
   - [Foley & Lardner](https://www.foley.com/insights/publications/2026/11/blue-wave-new-ai-rules-what-democratic-control-of-congress-means-for-ai-regulation/)
-- **UK Cyber Security and Resilience Bill cleared the Lords; at Commons November 24** · UK · 2026-11-02 · last checked 2026-11-24
+- **UK Cyber Security and Resilience Bill cleared the Lords; at Commons November 24** · UK · 2026-11-02 · last checked 2026-12-01
   - Citation: Cyber Security and Resilience (Network and Information Systems) Bill (DSIT).
   - [UK Parliament: bill stages](https://bills.parliament.uk/bills/4035/stages)
   - [Hansard: Lords report stage (Oct. 26)](https://hansard.parliament.uk/Lords/2026-10-26/debates/B413EFAE-E7D4-4742-986D-092884E0D8D1/CyberSecurityAndResilience(NetworkAndInformationSystems)Bill)
@@ -187,7 +193,7 @@ _Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
   - Citation: Online Safety Act 2023, ss. 9(4), 11(4); Ofcom investigation into Meta Platforms Inc. (Oct. 6, 2026).
   - [Ofcom investigation page](https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/investigation-into-metas-compliance-with-illegal-content-risk-assessment-duties)
   - [LBC report](https://www.lbc.co.uk/article/ofcom-meta-online-safety-act-5HjdjSQ_2/)
-- **US critical infrastructure cyber reporting rule is at final White House review** · US · 2026-10-01 · last checked 2026-11-24
+- **US critical infrastructure cyber reporting rule is at final White House review** · US · 2026-10-01 · last checked 2026-12-01
   - Citation: 6 U.S.C. § 681 et seq. (CIRCIA).
   - [Security.io: final rule enters OMB review (Oct. 5, 2026)](https://www.security.io/articles/2026/10/05/circia-final-rule-enters-omb-review)
   - [Nextgov/FCW: CISA updates reporting form (Nov. 2026)](https://www.nextgov.com/cybersecurity/2026/11/cisa-updates-cyber-reporting-form-broader-incident-mandate-awaits-approval/417130/)
@@ -227,7 +233,7 @@ _Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
   - Citation: Data (Use and Access) Act 2025, c. 18.
   - [Kennedys commencement guide](https://www.kennedyslaw.com/en/thought-leadership/article/2026/the-data-use-and-access-act-2025-commencement-dates-and-planned-guidance-for-2026)
   - [Mayer Brown on complaints](https://www.mayerbrown.com/zh-hans/insights/publications/2026/02/preparing-for-the-data-use-and-access-act-2025-upcoming-complaints-procedure-requirement)
-- **Canada's lawful access bill C-22 — civil society urges Senate amendments before recess** · CA · 2026-06-18 · last checked 2026-11-24
+- **Canada's lawful access bill C-22 — Senate committee sends back 11 amendments** · CA · 2026-06-18 · last checked 2026-12-01
   - Citation: Bill C-22, Lawful Access Act, 2026.
   - [OPC statement to Senate SECD (Nov. 2, 2026)](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261102/)
   - [OPC submission](https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_260526/)
@@ -244,14 +250,14 @@ _Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
   - [WSGR summary](https://www.wsgrdataadvisor.com/2026/06/uk-announces-social-media-ban-and-broader-online-restrictions-for-users-under-16/)
   - [Ofcom industry bulletin (Oct. 2026)](https://www.ofcom.org.uk/online-safety/protecting-children/online-safety-industry-bulletin-october-2026)
   - [Ofcom: rapid assessment of age assurance at 16](https://www.ofcom.org.uk/online-safety/protecting-children/rapid-assessment-of-highly-effective-age-assurance-at-16)
-- **Canada's Bill C-36 would replace PIPEDA with a tougher privacy law** · CA · 2026-06-15 · last checked 2026-11-24
+- **Canada's Bill C-36 would replace PIPEDA with a tougher privacy law** · CA · 2026-06-15 · last checked 2026-12-01
   - Citation: Bill C-36, 45th Parl., 1st Sess. First reading June 15, 2026.
   - [openparliament.ca](https://openparliament.ca/bills/45-1/C-36/)
   - [Canadian Privacy Scan (detail)](https://tonhs.github.io/Privacy-and-AI-Reg-Scan/)
 - **Canada's critical infrastructure cyber law receives Royal Assent** · CA · 2026-06-15 · last checked 2026-10-04
   - Citation: S.C. 2026, c. 9 (former Bill C-8).
   - [openparliament.ca](https://openparliament.ca/bills/45-1/C-8/)
-- **Canada's Bill C-34 is at committee: hearings underway November 17, 19, 24+** · CA · 2026-06-10 · last checked 2026-11-24
+- **Canada's Bill C-34 is at committee: hearings underway November 17, 19, 24+** · CA · 2026-06-10 · last checked 2026-12-01
   - Citation: Bill C-34, 45th Parl., 1st Sess. Introduced June 10, 2026.
   - [LEGISinfo: Bill C-34](https://www.parl.ca/legisinfo/en/bill/45-1/c-34)
   - [CHPC study page](https://www.ourcommons.ca/Committees/en/CHPC/StudyActivity?studyActivityId=13668976)
@@ -303,7 +309,7 @@ _Generated from `scan.json` (current to 2026-11-24). Do not edit by hand._
   - Citation: Ind. SB 5; Ky. HB 15; R.I. HB 7787/SB 2500.
   - [MultiState](https://www.multistate.us/insider/2026/2/4/all-of-the-comprehensive-privacy-laws-that-take-effect-in-2026)
 
-_37 items, 93 unique source links._
+_38 items, 97 unique source links._
 <!-- cited:end -->
 
 ## 3. Update log
@@ -315,3 +321,5 @@ _37 items, 93 unique source links._
 | 2026-10-22 | LEGISinfo / openparliament.ca (C-36, C-34, C-22), OPC news, Ofcom (news, Oct. industry bulletin), bills.parliament.uk (CSR Bill), CMA, FTC / state AG coverage, White House Super Intelligence Force, Colorado AG rulemaking, Senate KOSA, Cyber Centre and CISA, CRTC/streaming, CUSMA, UK DST | FTC demands to OpenAI and Anthropic plus eight state AG suits against OpenAI; critical PHP vulnerabilities (Cyber Centre, CISA); Canada's Children's Privacy Code; CMA proposed SMS designation of Microsoft business software | Super Intelligence Force first meeting (Oct. 15); Ofcom Grok update in UK OSA item; Ofcom age-check assessment timing in UK under-16 item; Colorado revised draft rules and Oct. 26 hearing; Senate Commerce KOSA (Aug. 5) added to KIDS Act item; C-34 second-reading debate began Oct. 21; C-36 text corrected (not yet debated); all four brief points rewritten; comparison grid (CA privacy and online safety, US AI, UK competition) and watch list updated; Cyber Centre added to monitored sources | — |
 | 2026-11-12 | LEGISinfo / openparliament.ca (C-36, C-34, C-22), CHPC, Senate SECD coverage, Budget 2026, bills.parliament.uk and Hansard (CSR Bill), Ofcom (age assurance at 16, Grok update), judiciary.uk, CMA, OIRA / CISA (CIRCIA), Colorado AG rulemaking, White House E.O. 14434, US midterm coverage, CRTC/streaming, CUSMA | US midterms (Democrats projected to win Congress); High Court upholds Ofcom information notices (Meta, X, TikTok); Canada Budget 2026 and new digital regulator funding | C-34 at committee (track 2); C-22 at Senate committee with OPC call for amendments; Canada signs AI incident early-warning declaration (Nov. 9) added to AI item; UK CSR Bill through Lords stages, back to Commons; Ofcom age checks at 16 findings in UK under-16 item; Colorado rules not yet final; CIRCIA still pending at OIRA; all four brief points rewritten; comparison grid (CA online safety, US AI, UK online safety, UK cyber) and watch list updated | Watch: CSR Lords report (Oct 26), Ofcom age-check assessment, Colorado Oct 26 hearing (all resolved) |
 | 2026-11-12 (verification pass) | bills.parliament.uk stages (CSR Bill), AP / CBS midterm tallies, Budget 2026 Ch. 5, OPC Senate statement (Nov. 2) | — | CSR Bill: Lords 3rd reading confirmed Nov. 2, Commons consideration of Lords amendments Nov. 24 (track, brief, grid, watch); midterms: Democrats won both chambers (AP Nov. 9 tally); budget item wording and source; C-22 testimony dated Nov. 2 | — |
+| 2026-11-24 | bills.parliament.uk (CSRB), openparliament.ca / LEGISinfo (C-22, C-34, C-36), US Congress.gov, White House, Colorado AG, CMA | Colorado AG AI rules effective Jan 1 added; CSRB Commons vote pending; US midterms; White House SI EO | CSRB uk-csr-commons added as companion item; C-22 at Senate SECD; C-34 meetings 53–55; C-36 2nd reading begun; watch list updated | — |
+| 2026-12-01 | LEGISinfo / openparliament.ca (C-22, C-34, C-36), bills.parliament.uk (CSRB), Hansard Nov. 24, CTV / Global News / CBC, Nat'l Law Review / HIPAA Journal (CIRCIA), Bloomberg Law (KIDS Act) | Canada federal AI cyberattack (ca-fedcyber2026) | CSRB: Commons rejected two Lords amendments Nov. 24; bill in ping-pong; C-22: Senate committee report tabled Nov. 26 with 11 amendments, bill at Senate report stage; C-34: meeting 56 (Nov. 26); C-36: 2nd reading debate Nov. 30; CIRCIA: Dec. 11 sunset deadline noted; KIDS Act: lame-duck prospects fading; compare CA Privacy and Cybersecurity cells updated; brief rewritten; watch list updated | — |
